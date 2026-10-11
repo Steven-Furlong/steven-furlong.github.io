@@ -20,6 +20,18 @@ export const profile = {
 
 export const experience = [
   {
+    company: 'Company Confidential',
+    role: 'Endpoint Systems Specialist',
+    type: 'Permanent Full-time',
+    location: 'Toronto, ON, Canada · Remote',
+    period: 'Jun 2026 — Present',
+    bullets: [
+      'Delivered technical support for mobile and desktop operating systems, diagnosing hardware, software, and networking issues.',
+      'Troubleshot user account synchronization, cloud storage access, single sign-on (SSO), and system update failures.',
+      'Utilized remote diagnostic tools, proprietary CRMs, and internal knowledge bases to guide end-users through step-by-step resolution paths.',
+    ],
+  },
+  {
     company: 'Syntaxis',
     role: 'Embedded Systems Engineer',
     type: 'Startup',
