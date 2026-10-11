@@ -134,7 +134,7 @@ export const projects = [
     demo: null,
   },
   {
-    title: 'EMU Flight Display — Indian Flight School',
+    title: 'EMU Flight Display — Aviacons Pilot Training Institute',
     tagline: 'A Raspberry Pi-powered instrument display for professional pilot training.',
     description:
       'Built a Raspberry Pi-powered display replicating aircraft instrumentation for a professional flight school client, including remote international deployment.',
