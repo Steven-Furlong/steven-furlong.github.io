@@ -58,7 +58,7 @@ export default function Hero() {
           <a className="btn btn--ghost" href="#contact">
             Get In Touch
           </a>
-          <a className="btn btn--ghost" href={profile.resumeFile} download>
+          <a className="btn btn--ghost" href={profile.resumeFile} download="StevenFurlong_Resume.pdf">
             Download Résumé
           </a>
         </div>

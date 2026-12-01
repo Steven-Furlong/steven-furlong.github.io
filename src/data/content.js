@@ -11,7 +11,7 @@ export const profile = {
   linkedin: 'https://linkedin.com/in/stevendominic-furlong',
   github: 'https://github.com/Steven-Furlong',
   legacyPortfolio: 'https://stevenfurlongportfolio.webflow.io',
-  resumeFile: '/resume.pdf',
+  resumeFile: '/StevenFurlong_Resume.pdf',
   // Drop a headshot into public/profile.jpg to have it appear in the About section.
   photo: '/profile.jpg',
   summary:
