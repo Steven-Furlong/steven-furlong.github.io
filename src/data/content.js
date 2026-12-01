@@ -104,7 +104,7 @@ export const skills = [
   },
   {
     category: 'Cloud & Platforms',
-    items: ['Cloudflare (Workers, D1, Pages, DNS)', 'Google Workspace Admin', 'Google Cloud IAM', 'Azure', 'RustDesk', 'Configuration Management'],
+    items: ['Cloudflare (Workers, D1, Pages, DNS)', 'Google Workspace Admin', 'Google Cloud IAM', 'Azure', 'RustDesk', 'Remote Support & Troubleshooting', 'Configuration Management'],
   },
   {
     category: 'Hardware',
