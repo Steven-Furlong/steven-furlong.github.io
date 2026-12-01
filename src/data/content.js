@@ -96,15 +96,15 @@ export const skills = [
   },
   {
     category: 'Networking',
-    items: ['TCP/IP', 'DNS', 'DHCP', 'VPN'],
+    items: ['TCP/IP', 'DNS', 'DHCP', 'VPN', 'SPF/DKIM/DMARC'],
   },
   {
     category: 'Cybersecurity',
-    items: ['Endpoint Security', 'Incident Response', 'Root-Cause Analysis'],
+    items: ['Endpoint Security', 'Incident Response', 'Root-Cause Analysis', 'OAuth 2.0 & SSO', 'Secrets Management'],
   },
   {
-    category: 'Tools & Platforms',
-    items: ['RustDesk', 'Azure', 'Remote Support & Troubleshooting', 'Configuration Management'],
+    category: 'Cloud & Platforms',
+    items: ['Cloudflare (Workers, D1, Pages, DNS)', 'Google Workspace Admin', 'Google Cloud IAM', 'Azure', 'RustDesk', 'Remote Support & Troubleshooting', 'Configuration Management'],
   },
   {
     category: 'Hardware',
@@ -115,6 +115,21 @@ export const skills = [
 // Pulled from stevenfurlongportfolio.webflow.io — add repo/demo links as they
 // become available (most of these are client hardware builds without public repos).
 export const projects = [
+  {
+    title: 'Syntaxis: Profit Dashboard for Etsy Sellers',
+    tagline: 'A hosted SaaS app I run, live at syntaxislab.com.',
+    description:
+      'A profit, parts and inventory dashboard for Etsy makers. I configured passwordless sign-in with hashed one-time links, Gmail API sending through a Google Cloud service account with domain-wide delegation, SPF, DKIM and DMARC on the domain, encrypted secrets and per-account data isolation on Cloudflare, and wrote the privacy policy for BC PIPA and PIPEDA. Designed, configured and deployed by me, with AI-assisted development.',
+    tags: ['Cloudflare Workers', 'D1', 'Google Workspace', 'Google Cloud IAM', 'OAuth 2.0', 'SPF/DKIM/DMARC', 'Stripe', 'PIPEDA'],
+    placeholder: false,
+    featured: true,
+    image: '/projects/syntaxis-overview.webp',
+    imageAlt: 'The Syntaxis dashboard showing money kept after Etsy fees, a running revenue chart, fees by type and orders to ship, using example shop data.',
+    imageNote: 'Example shop data',
+    repo: null,
+    demo: 'https://syntaxislab.com',
+    demoLabel: 'Live site',
+  },
   {
     title: 'EMG Controlled Robotic Hand',
     tagline: 'A robotic hand driven by real-time EMG signals captured from muscle activity.',

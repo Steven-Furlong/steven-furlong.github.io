@@ -638,6 +638,56 @@ button {
   color: var(--accent);
 }
 
+/* Featured project: screenshot beside the write-up, full width of the grid */
+.project-card__body {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.project-card--featured {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  gap: 28px;
+  align-items: center;
+}
+
+.project-card--featured .project-card__body {
+  position: relative;
+}
+
+.project-card--featured h3 {
+  padding-right: 0;
+}
+
+.project-card__shot {
+  margin: 0;
+}
+
+.project-card__shot img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  border: 1px solid var(--border-strong);
+  box-shadow: var(--shadow-lg);
+}
+
+.project-card__shot figcaption {
+  margin-top: 8px;
+  font-family: var(--mono);
+  font-size: 11px;
+  color: var(--text-faint);
+}
+
+@media (max-width: 900px) {
+  .project-card--featured {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+}
+
 /* ---------- Skills ---------- */
 
 .skills-grid {
