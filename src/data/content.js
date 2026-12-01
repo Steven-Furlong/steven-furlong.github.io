@@ -119,7 +119,7 @@ export const projects = [
     title: 'Syntaxis: Profit Dashboard for Etsy Sellers',
     tagline: 'A hosted SaaS app I run, live at syntaxislab.com.',
     description:
-      'A profit, parts and inventory dashboard for Etsy makers. I configured passwordless sign-in with hashed one-time links, Gmail API sending through a Google Cloud service account with domain-wide delegation, SPF, DKIM and DMARC on the domain, encrypted secrets and per-account data isolation on Cloudflare, and wrote the privacy policy for BC PIPA and PIPEDA. Designed, configured and deployed by me, with AI-assisted development.',
+      'A profit, parts and inventory dashboard for Etsy makers. I configured passwordless sign-in with hashed one-time links, Gmail API sending through a Google Cloud service account with domain-wide delegation, SPF, DKIM and DMARC on the domain, encrypted secrets and per-account data isolation on Cloudflare, and wrote the privacy policy for BC PIPA and PIPEDA. Designed, configured and deployed by me.',
     tags: ['Cloudflare Workers', 'D1', 'Google Workspace', 'Google Cloud IAM', 'OAuth 2.0', 'SPF/DKIM/DMARC', 'Stripe', 'PIPEDA'],
     placeholder: false,
     featured: true,
