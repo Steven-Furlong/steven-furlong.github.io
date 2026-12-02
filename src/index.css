@@ -227,7 +227,7 @@ button {
   top: -180px;
   left: 50%;
   transform: translateX(-50%);
-  width: 900px;
+  width: min(900px, 100vw);
   height: 500px;
   background: radial-gradient(closest-side, rgba(94, 234, 212, 0.16), transparent);
   filter: blur(10px);
@@ -521,6 +521,13 @@ button {
   font-size: 13px;
   color: var(--text-muted);
   white-space: nowrap;
+}
+
+/* Long date ranges wrap on phones instead of pushing the page sideways */
+@media (max-width: 560px) {
+  .timeline__period {
+    white-space: normal;
+  }
 }
 
 .timeline__bullets {
